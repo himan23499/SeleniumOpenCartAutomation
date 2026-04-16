@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+<listeners>
+<listener class-name="utilities.ExtentReportManager"></listener>
+</listeners>
+<groups>
+	<run>
+		<include name="master"></include>
+		<!-- <exclude name="sanity"></exclude> -->
+	</run>
+</groups>
+<parameter name="browser" value="chrome"></parameter>
+   <parameter name="os" value="windows"></parameter>
+  <test thread-count="5" name="Test">
+    <classes>
+    <class name="testCases.TC001_AccountRegistrationTest"/> 
+      <class name="testCases.TC002_LoginTest"/>
+      <!-- <class name="testCases.TC003_LoginTestDataDriven"/> -->
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

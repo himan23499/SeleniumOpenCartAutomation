@@ -1,0 +1,627 @@
+10:54:02.437 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\AppData\Local\Temp\testng-eclipse--726667339\testng-customsuite.xml"
+10:54:02.815 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+10:54:02.821 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+10:54:02.825 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.826 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.827 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.828 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.830 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.831 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.847 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 12 ms.
+10:54:02.866 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 19 ms.
+10:54:02.869 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.873 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+10:54:02.875 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.876 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.877 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.877 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.881 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.882 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.883 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.884 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.891 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.892 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+10:54:02.892 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.892 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.895 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+10:54:02.896 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+10:54:02.899 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.900 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.902 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:54:02.903 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:54:02.925 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\AppData\Local\Temp\testng-eclipse--726667339\testng-customsuite.xml
+
+10:54:02.967 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 9 ms.
+10:54:12.615 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+10:54:12.974 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+10:54:13.893 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+10:54:13.905 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+10:54:14.880 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+10:54:16.245 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+10:54:57.534 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@345cf395: 112 ms
+10:54:57.537 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@2257fadf: 2 ms
+10:54:57.549 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@53ac845a: 11 ms
+10:54:57.557 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@bb9ab64: 8 ms
+10:54:57.565 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@26d820eb: 8 ms
+10:54:57.565 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@507d20bb: 0 ms
+10:55:30.478 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\AppData\Local\Temp\testng-eclipse-1367090202\testng-customsuite.xml"
+10:55:30.817 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.823 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+10:55:30.826 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.826 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.827 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.828 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.829 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.829 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.846 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 13 ms.
+10:55:30.865 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 18 ms.
+10:55:30.868 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.869 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.870 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.870 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.871 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.871 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.873 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.873 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.874 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.874 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.882 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+10:55:30.883 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+10:55:30.885 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.885 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.885 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+10:55:30.887 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+10:55:30.900 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\AppData\Local\Temp\testng-eclipse-1367090202\testng-customsuite.xml
+
+10:55:30.935 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+10:55:34.599 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+10:55:34.904 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+10:55:35.835 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+10:55:35.838 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+10:55:36.870 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+10:55:38.273 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+10:56:19.512 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@17740dae: 84 ms
+10:56:19.515 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@bc4d5e1: 3 ms
+10:56:19.524 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@4d774249: 9 ms
+10:56:19.532 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6aef4eb8: 8 ms
+10:56:19.540 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4393593c: 8 ms
+10:56:19.540 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@314c8b4a: 0 ms
+11:06:36.596 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:06:36.643 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:06:56.494 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:06:56.541 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:06:56.920 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:07:04.166 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+11:07:05.377 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+11:07:08.432 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+11:07:08.459 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+11:07:08.568 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+11:07:08.928 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+11:07:10.350 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+11:07:10.350 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+11:07:11.088 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+11:07:11.778 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+11:07:12.922 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+11:07:13.709 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+11:08:20.730 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:08:20.792 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:08:21.191 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:08:49.682 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:08:49.710 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:08:50.133 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:08:59.589 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+11:08:59.604 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+11:08:59.992 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+11:09:00.180 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+11:09:01.280 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+11:09:01.309 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+11:09:01.417 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+11:09:01.418 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+11:09:03.626 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+11:09:04.563 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+11:09:05.749 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+11:09:06.388 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+11:13:13.020 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\AppData\Local\Temp\testng-eclipse--2095566700\testng-customsuite.xml"
+11:13:13.516 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+11:13:13.524 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+11:13:13.526 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.527 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.528 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.528 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.553 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 15 ms.
+11:13:13.573 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 18 ms.
+11:13:13.576 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+11:13:13.576 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.577 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.579 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.579 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.580 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.582 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.582 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.583 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.583 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.588 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.589 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.589 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.590 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.591 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.592 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.594 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.596 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.596 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+11:13:13.596 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:13:13.608 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\AppData\Local\Temp\testng-eclipse--2095566700\testng-customsuite.xml
+
+11:13:13.640 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+11:13:14.131 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@569bf9eb: 307 ms
+11:13:14.153 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@5241cf67: 22 ms
+11:13:14.202 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@64337702: 47 ms
+11:13:14.225 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@4215838f: 22 ms
+11:13:14.239 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@26fb628: 13 ms
+11:13:14.239 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3e2943ab: 0 ms
+11:13:41.601 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:13:41.687 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:13:42.080 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:14:29.336 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:14:29.396 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:14:29.785 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:15:31.142 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:15:31.171 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:15:31.590 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:16:49.599 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:16:49.628 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:16:50.057 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:21:38.790 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:21:38.840 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:21:39.242 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:22:42.910 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:22:42.971 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:22:43.375 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:24:11.867 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\testng.xml"
+11:24:11.899 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\testng.xml] otherwise TestNG may fail or not work as expected.
+11:24:12.327 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\testng.xml
+
+11:24:18.151 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+11:24:18.556 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+11:24:20.075 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+11:24:20.102 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+11:24:21.125 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+11:24:23.493 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+12:19:01.139 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+12:19:01.185 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+12:19:01.597 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+12:19:11.567 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ********
+12:19:13.475 [main] INFO  testCases.TC002_LoginTest - ******** TC002_LoginTest Execution Finished *********
+16:20:46.995 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+16:20:47.051 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+16:20:47.435 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+16:20:58.909 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:20:58.918 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:20:58.928 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:01.237 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:01.243 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:01.249 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:01.420 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:01.435 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:01.446 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:01.608 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:01.612 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:01.619 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:01.740 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:01.746 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:01.750 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:01.846 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:01.849 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:01.857 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:01.943 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:01.947 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:01.952 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:02.081 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:02.082 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:02.085 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:02.176 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:02.182 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:02.183 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:02.268 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:02.274 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:02.300 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:02.405 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:02.417 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:02.422 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:02.599 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:02.625 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:02.628 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:02.757 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:02.760 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:02.762 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:02.901 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:02.924 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:02.933 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:03.068 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:03.070 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:03.072 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:03.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:03.183 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:03.185 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:03.299 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:03.303 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:03.304 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:03.417 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:03.419 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:03.421 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:03.514 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:03.515 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:03.521 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:03.693 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:21:03.699 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:21:03.702 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:21:03.875 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:21:07.442 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:21:07.455 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:21:10.250 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:21:10.278 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:21:13.493 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:21:26.047 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:21:26.059 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:21:29.255 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:21:29.270 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:21:40.552 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:23:29.510 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+16:23:29.533 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+16:23:29.892 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+16:23:36.066 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:36.079 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:36.090 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:38.157 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:38.161 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:38.176 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:38.336 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:38.348 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:38.352 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:38.525 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:38.530 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:38.535 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:38.621 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:38.626 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:38.630 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:38.709 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:38.715 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:38.719 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:38.805 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:38.812 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:38.815 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:38.899 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:38.901 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:38.907 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:38.997 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.002 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.005 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.094 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.096 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.103 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.199 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.204 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.208 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.315 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.320 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.330 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.413 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.415 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.417 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.516 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.519 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.520 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.591 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.595 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.600 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.662 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.666 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.668 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.735 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.737 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.740 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.848 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.854 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.858 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:39.941 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:39.949 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:39.959 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:40.023 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:23:40.026 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:23:40.027 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:23:40.242 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:23:43.722 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:23:43.739 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:23:46.800 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:23:46.815 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:23:49.949 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:23:49.966 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:24:01.288 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:24:01.304 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:24:04.436 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:24:04.451 [main] INFO  testCases.TC003_LoginTestDataDriven - ****** Starting TC003_LoginTestDataDriven ********
+16:24:15.821 [main] INFO  testCases.TC003_LoginTestDataDriven - ******** TC003_LoginTestDataDriven Execution Finished *********
+16:49:20.626 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\grouping.xml"
+16:49:20.713 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\grouping.xml] otherwise TestNG may fail or not work as expected.
+16:49:21.276 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\grouping.xml
+
+16:51:12.060 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\grouping.xml"
+16:51:12.134 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\grouping.xml] otherwise TestNG may fail or not work as expected.
+16:51:12.581 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\grouping.xml
+
+16:51:18.721 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+16:51:19.112 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+16:51:20.024 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+16:51:20.028 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+16:51:21.121 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+16:51:22.368 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+16:51:27.758 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ********
+16:51:30.661 [main] INFO  testCases.TC002_LoginTest - ******** TC002_LoginTest Execution Finished *********
+18:18:22.146 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\grouping.xml"
+18:18:22.180 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\grouping.xml] otherwise TestNG may fail or not work as expected.
+18:18:22.510 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\grouping.xml
+
+18:18:31.322 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+18:18:31.574 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+18:18:32.128 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+18:18:32.131 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+18:18:32.768 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+18:18:33.498 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+18:18:37.394 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ********
+18:32:12.731 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\grouping.xml"
+18:32:12.764 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\grouping.xml] otherwise TestNG may fail or not work as expected.
+18:32:13.096 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\grouping.xml
+
+18:32:17.680 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+18:32:18.018 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+18:32:18.560 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+18:32:18.564 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+18:32:19.360 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+18:32:20.050 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+18:32:23.814 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ********
+18:33:38.336 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\grouping.xml"
+18:33:38.356 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\grouping.xml] otherwise TestNG may fail or not work as expected.
+18:33:38.684 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\grouping.xml
+
+18:33:43.142 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+18:33:43.420 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+18:33:43.952 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+18:33:43.956 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+18:33:44.618 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+18:33:45.384 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+18:33:49.103 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ********
+18:35:33.320 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\grouping.xml"
+18:35:33.340 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\grouping.xml] otherwise TestNG may fail or not work as expected.
+18:35:33.652 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\grouping.xml
+
+18:35:37.927 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+18:35:38.192 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+18:35:38.724 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+18:35:38.729 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+18:35:39.488 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+18:35:40.304 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+18:35:43.741 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ********
+18:41:10.750 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\grouping.xml"
+18:41:10.773 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\grouping.xml] otherwise TestNG may fail or not work as expected.
+18:41:11.159 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\grouping.xml
+
+18:41:16.048 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+18:41:16.409 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+18:41:16.954 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+18:41:16.962 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+18:41:17.738 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+18:41:18.432 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+18:41:22.061 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ********
+18:42:27.084 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\grouping.xml"
+18:42:27.105 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\grouping.xml] otherwise TestNG may fail or not work as expected.
+18:42:27.425 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\grouping.xml
+
+18:42:31.788 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+18:42:31.988 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+18:42:32.508 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+18:42:32.519 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+18:42:33.227 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+18:42:33.937 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+18:42:37.707 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ********
+16:23:22.350 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+16:23:22.399 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+16:23:23.030 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+16:23:37.317 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+16:23:37.657 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+16:23:38.778 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+16:23:38.800 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+16:23:39.581 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+16:23:40.838 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+16:24:25.719 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ********
+16:28:05.102 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\CrossBrowsertesting.xml"
+16:28:05.149 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\CrossBrowsertesting.xml] otherwise TestNG may fail or not work as expected.
+16:28:05.537 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\CrossBrowsertesting.xml
+
+16:28:12.155 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+16:28:13.242 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+16:28:14.943 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+16:28:14.947 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+16:28:15.376 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+16:28:15.376 [TestNG-tests-1] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+16:31:57.621 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Dell\AppData\Local\Temp\testng-eclipse--439936768\testng-customsuite.xml"
+16:31:57.891 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+16:31:57.894 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+16:31:57.897 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.897 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.898 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.899 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.900 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.900 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.909 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+16:31:57.922 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 12 ms.
+16:31:57.925 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.926 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.927 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.927 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.932 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.932 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.934 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.935 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.936 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.936 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.941 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.941 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.941 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.942 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.943 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.944 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.950 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.950 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.950 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+16:31:57.951 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+16:31:57.964 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Dell\AppData\Local\Temp\testng-eclipse--439936768\testng-customsuite.xml
+
+16:31:57.995 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 10 ms.
+16:31:58.292 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@44c79f32: 124 ms
+16:31:58.325 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@30ea8c23: 32 ms
+16:31:58.345 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3e2943ab: 20 ms
+16:31:58.363 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@51df223b: 18 ms
+16:31:58.371 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3e2822: 8 ms
+16:31:58.371 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@79e18e38: 0 ms
+23:38:38.846 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+23:38:38.878 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+23:38:39.261 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+23:42:31.748 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+23:42:31.771 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+23:42:32.042 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+23:46:52.781 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+23:46:52.806 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+23:46:53.066 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+23:48:13.325 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+23:48:13.352 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+23:48:13.739 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+06:43:00.359 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+06:43:00.402 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+06:45:05.980 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+06:45:06.015 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+06:45:24.561 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+06:45:24.900 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+06:45:25.781 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+06:45:25.800 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+06:45:26.587 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+06:45:27.697 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+06:59:49.498 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+06:59:49.527 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+06:59:54.598 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+06:59:54.955 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+06:59:55.655 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+06:59:55.671 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+06:59:56.453 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+06:59:57.253 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+23:42:20.634 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+23:42:20.682 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+23:43:58.051 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+23:43:58.077 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+23:47:48.165 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+23:47:48.193 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+23:47:55.366 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+23:48:05.557 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+23:48:05.557 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+23:54:40.265 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+23:54:40.293 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+23:54:40.745 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+23:54:46.490 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+23:54:56.578 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+23:54:56.579 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+00:04:13.694 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+00:04:13.724 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+00:04:14.126 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+00:04:17.976 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+00:04:18.280 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+00:04:18.847 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+00:04:18.870 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+00:04:29.454 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+00:04:29.454 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+00:10:52.153 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+00:10:52.186 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+00:10:52.592 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+00:10:56.786 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+00:10:57.086 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+00:10:58.367 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+00:10:58.388 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+00:11:09.178 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+00:11:09.178 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+00:14:24.957 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+00:14:24.981 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+00:14:25.334 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Selenium Projects\Opencartv21\MasterTest.xml
+
+00:14:29.385 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+00:14:29.619 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+00:14:30.278 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+00:14:30.303 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+00:14:32.964 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+00:14:33.116 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********
+00:18:04.777 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Selenium Projects\Opencartv21\MasterTest.xml"
+00:18:04.806 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Selenium Projects\Opencartv21\MasterTest.xml] otherwise TestNG may fail or not work as expected.
+00:18:08.974 [main] INFO  testCases.TC001_AccountRegistrationTest - ******** Starting TC001_AccountRegirstrationPage *********
+00:18:09.279 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On My Account
+00:18:09.855 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked On Register
+00:18:09.860 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details....
+00:18:11.960 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Registration Confirmation Message
+00:18:12.138 [main] INFO  testCases.TC001_AccountRegistrationTest - ******* Finished TC001_AccountRegirstrationPage *********

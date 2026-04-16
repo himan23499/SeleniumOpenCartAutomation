@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+
+<parameter name="browser" value="chrome"></parameter>
+   <parameter name="os" value="windows"></parameter>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="testCases.TC001_AccountRegistrationTest"/> 
+   <!--  <class name="testCases.TC002_LoginTest"/>-->
+    <!--  <class name="testCases.TC003_LoginTestDataDriven"/>  -->
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

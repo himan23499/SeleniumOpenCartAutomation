@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" thread-count="5" parallel="tests">
+
+  <test  name="MasterTest">
+  <parameter name="browser" value="chrome"></parameter>
+   <parameter name="os" value="windows"></parameter>
+    <classes>
+      <class name="testCases.TC001_AccountRegistrationTest"/>
+    </classes>
+  </test> <!-- MasterTest -->
+  
+  <test thread-count="5" name="MasterTest1">
+  <parameter name="browser" value="edge"></parameter>
+  <parameter name="os" value="windows"></parameter> 
+    <classes>
+      <class name="testCases.TC001_AccountRegistrationTest"/>
+    </classes>
+  </test> --> 
+</suite> <!-- Suite -->
